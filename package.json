@@ -1,0 +1,10 @@
+{
+  "name": "life-todo-list",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js"
+  }
+}
